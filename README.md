@@ -30,6 +30,6 @@ B.Sc. Botany
 ### Career Goal
 Aspiring Computational Biology researcher interested in cancer research, AI-driven biomedical discovery and international doctoral research opportunities.
 
-📧 Contact: [Your professional email]
+📧 Contact: sharmasejal0411@gmail.com
 
-🔗 LinkedIn: [Your LinkedIn URL]
+🔗 LinkedIn: https://www.linkedin.com/in/sejal-sharma-874035312
